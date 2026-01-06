@@ -1,0 +1,565 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-header{
+    position: fixed !important;
+    top: 0 !important;
+    width: 100%;
+    left: 0;
+    z-index: 10000;
+}
+.section1{
+    height: 100vh;
+    background-image: url(../photos/arabiatta-e1543409351494.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.section1-details{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  margin-bottom: 5px;
+}
+.section1-details h2{
+    font-size: 45px ;
+}
+.section1-details button{
+    
+    text-align: center;
+    border: 0;
+    cursor: pointer;
+   
+    margin-right: 3px;
+
+}
+
+.section2-heading{
+    text-align: center;
+}
+.custom-line {
+ width: 40%;          
+  height: 5px;          
+  background-color: grey; 
+  border: none;       
+  margin: 20px auto;    
+}
+.section2-about{
+    background-color: rgba(59, 55, 55, 0.404);
+    
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 5px;
+  color: #302b2b;
+}
+.section2-about i{
+    font-size: 30px;
+}
+
+.section2-about::after{
+    content: " ";
+    position: absolute;
+    background-color: rgb(80, 78, 74);
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    transition: 1s;
+    opacity: .7;
+}
+.section2-about:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: .3;
+}
+
+.section3-photo{
+    background-image: url(../photos/02082015180502.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.section3-detail{
+    text-align: center;
+}
+.div-photo-detail{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.custom-line {
+  min-width: 40%;          
+  min-height: 5px;          
+  background-color: grey; 
+  border: none;       
+  margin: 20px auto;    
+}
+.section3-photos{
+    background-color: antiquewhite;
+   
+}
+.section3-photo1{
+    background-image: url(../photos/Pasta.jpg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo2{
+    background-image: url(../photos/tItalian.png);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo3{
+    background-image: url(../photos/images\ \(3\).jpeg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo4{
+    background-image: url(../photos/177957.jpg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo5{
+    background-image: url(../photos/02082015180502.jpg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo6{
+    background-image: url(../photos/gZzQALFOoS73aSxLBkKQToskNvW2iu9yoLJOL570.jpeg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.section3-photo1,
+.section3-photo2,
+.section3-photo3,
+ .section3-photo4,
+ .section3-photo5,
+ .section3-photo6{
+    min-height: 250px; /* أو أي قيمة تناسبك */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px; /* لو عايزة زوايا مدورة */
+   margin: 25px;
+   position: relative;
+   overflow: hidden;
+}
+.div-photo-detail{
+    background-color: rgba(169, 169, 169, 0.411);
+      position: absolute;
+      min-width: 100%;
+      min-height: 100%;
+        top: 0;      
+    left: 0;     
+    right: 0;    
+    bottom: 0;
+   opacity: 0;
+    text-align: center;
+     transition: 1s;
+   
+    font-size: 25px;
+    
+}
+.div-photo-detail:hover{
+   
+    opacity: 1;
+   
+}
+.section4-div{
+    background-color: rgba(169, 169, 169, 0.411);
+    text-align: center;
+    margin: 25px;
+    /* font-size: 30px; */
+    min-height: 300px;
+    position: relative;
+}
+.section4-div-details p{
+    font-size: 20px;
+}
+
+.section4-div-details::after{
+    content: " ";
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     background-color: rgb(80, 78, 74);
+     opacity: .7;
+     transition: 1s;
+}
+.section4-div-details:hover::after{
+  width: 100%;
+   height: 100%;
+    opacity: .3;
+   
+}
+.section4-div-details:hover i{
+    color: #4d3232;
+}
+.section4-div small{
+    font-size: 20px;
+}
+.customs-line{
+     min-width: 50%;          
+  min-height: 5px;          
+  background-color: grey; 
+  border: none;       
+  margin: 10px ;    
+}
+.section5-div-photo{
+    min-width: 100%;
+    
+    position: absolute;
+    background-image: url(../photos/pngtree-a-plate-of-spaghetti-with-sauce-image_16152619.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+      min-height: 300px; 
+}
+.section5-circls {
+  position: absolute;
+  top: 320px;
+  left: 55%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.section5-circls div {
+  min-width: 25px;
+  min-height: 25px;
+  border-radius: 50%;
+  background-color: #4d323260;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: .5s;
+}
+.section5-photo{
+    display: flex;
+    flex-direction: column !important;
+}
+.section5-circls div:hover{
+   background-color: #4d3232d8;
+}
+
+.section6{
+    background-image: url(../photos/تيراميسو-اشهر-الاكلات-الايطالية.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 50vh;
+}
+.section6 {
+  min-height: 75vh;        /* يخلي القسم يملأ الشاشة */
+  display: flex;            /* تفعيل الفليكس */
+  align-items: center;      /* يوسّط رأسي */
+  justify-content: center;  /* يوسّط أفقي */
+ 
+}
+.section6 i{
+    font-size: 40px;
+    color: rgb(86, 98, 109);
+}
+.section6 small{
+    font-size: 20px;
+    color: #fff;
+}
+.section6-details{
+   background-color: rgba(59, 55, 55, 0.404);
+   padding: 15px;
+
+}
+.section6-circle{
+    min-width: 80px;
+    min-height: 80px;
+    border-radius: 50%;
+    background-color: #5f5a5adc;
+    text-align: center;
+    margin: auto;
+    padding: 13px;
+    font-size: 15px;
+}
+.section6-circle strong{
+    display: block;
+}
+.section6-details::after{
+    content: " ";
+    position: absolute;
+       background-color: rgb(80, 78, 74);
+       width: 100%;
+       height: 0;
+         top: 0;
+    left: 0;
+       transition: 1s;
+       opacity: .7;
+}
+.section6-details:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: .3;
+}
+
+.section6-details {
+  display: flex;
+  flex-direction: column; /* عشان العناصر تترتب فوق بعض */
+  justify-content: center; /* توسيط رأسي */
+  align-items: center;    /* توسيط أفقي */
+  min-height: 100%;           /* لازم يكون فيه ارتفاع محدد */
+  margin-bottom: 10px;
+}
+.section7{
+    background-image: url(../photos/salted-caramel-cake-batter.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section7-circle1{
+    min-width: 60px;
+    min-height: 60px;
+    border-radius: 50%;
+    background-image: url(../photos/images\ \(6\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.section7-circle2{
+    min-width: 60px;
+    min-height: 60px;
+    border-radius: 50%;
+    background-image: url(../photos/images\ \(7\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.section7-circle-details strong{
+    color: #fff;
+}
+.section7-details small{
+    color: #ffffff;
+}
+.section8-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    min-height: 500px;
+    background-color: gray;
+    margin-bottom: 5px;
+}
+.section8-photo1{
+ width: 80%;
+    min-height: 60%;
+  margin: auto;
+  padding: 10px;
+ background-image: url(../photos/b0d68627-0195-4113-8fd6-a14e62ee111d-711x400.webp);
+  background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+}
+.section8-photo2{
+ width: 80%;
+    min-height: 60%;
+  margin: auto;
+  padding: 10px;
+ background-image: url(../photos/75eb086d-5a32-4634-9d6e-6c704da600a7-400x400.webp);
+  background-repeat: no-repeat;
+    background-size: cover;
+   
+    position: relative;
+
+}
+.section8-photo3{
+ width: 80%;
+    min-height: 60%;
+  margin: auto;
+  padding: 10px;
+ background-image: url(../photos/f675c3ff-aa62-42a5-b8bf-c2e74a63cb5b-400x400.webp);
+  background-repeat: no-repeat;
+    background-size: cover;
+   
+    position: relative;
+
+}
+.section8-photo-details{
+    margin-bottom: 40px;
+    text-align: center;
+    color: #fff;
+}
+.section8-photo-icon{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(51, 47, 47);
+    color: #fff;
+    position: absolute;
+    text-align: center;
+    font-size: 25px;
+    padding: 10px;
+  
+      right: 0;            
+    top: 0;
+   justify-content: flex-end;
+   opacity: 0;
+}
+.section8-details::after{
+    content: " ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: .7;
+    transition: 1s;
+    width: 100%;
+    height: 0;
+      background-color: rgb(80, 78, 74);
+}
+.section8-details:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: .3;
+
+}
+.section8-details:hover  .section8-photo-icon{
+    opacity: 1;
+}
+.section8-photo-icon i{
+    padding-bottom: 10px;
+}
+.section9-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: grey;
+    min-height: 800px;
+    position: relative;
+    z-index: 1;
+}
+.section9-icons i{
+     
+font-size: 20px;
+color: #fff;
+
+   
+
+}
+.section9-photo1{
+    
+    top: 0;
+    width: 80%;
+    min-height: 60%;
+    background-image: url(../photos/49.webp);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.section9-photo2{
+    
+    top: 0;
+    width: 80%;
+    min-height: 60%;
+    background-image: url(../photos/tl.webp);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+.section9-photo3{
+    
+    top: 0;
+    width: 80%;
+    min-height: 60%;
+    background-image: url(../photos/0f9e04c5e8a23b17b9fa9caf9ba5a0c8.jpg);
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.section9-details a{
+    text-decoration: none;
+    color: #fff;
+}
+.section9-details a:hover{
+    text-decoration: underline;
+}
+.section9-details::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: .7;
+    transition: 1s;
+    width: 100%;
+    height: 0;
+       background-color: rgb(80, 78, 74);
+      z-index: -1;
+}
+.section9-details:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: .3;
+}
+.section9-details small{
+    transition: 1s;
+}
+.section9-details:hover small{
+    color: #fff;
+}
+.section10{
+    background-color: gray;
+    min-height:50vh;
+    margin: auto;
+}
+.section10-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.footer-photo{
+    background-image: url(../photos/pngtree-fresh-pasta-salad-with-shrimp-picture-image_12778635.jpg);
+   min-width: 300px;
+     min-height: 50vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 5px;
+}
+.footer-icon i{
+    font-size: 30px;
+    margin-right: 10px;
+    text-align: center;
+    margin-top: 5px;
+}
+.footer-icon{
+    margin: auto !important;
+    display: flex;
+}
+.footer-icon i:hover{
+    color: rgb(53, 43, 43);
+}
